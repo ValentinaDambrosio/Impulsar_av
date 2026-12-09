@@ -4,6 +4,33 @@ document.addEventListener("DOMContentLoaded", () => {
   const btn = document.getElementById("hamburgerBtn");
   const panel = document.getElementById("navbarPanel");
   if (!btn || !panel) return;
+
+  const navbar = document.querySelector(".navbar");
+  const contenedor = navbar.querySelector(".container");
+  const logo = navbar.querySelector(".logo");
+  const enBarra = navbar.querySelector(".nav-sobre-bar");
+
+  function ubicarSobre() {
+    if (!enBarra) return;
+    navbar.classList.remove("sobre-en-menu");
+    if (getComputedStyle(btn).display === "none") return;
+
+    const estilo = getComputedStyle(contenedor);
+    const disponible =
+      contenedor.clientWidth -
+      parseFloat(estilo.paddingLeft) -
+      parseFloat(estilo.paddingRight);
+    const espacio = parseFloat(estilo.columnGap) || 20;
+    const necesario =
+      logo.offsetWidth + enBarra.offsetWidth + Math.max(btn.offsetWidth, 40) + espacio * 2 + 8;
+
+    if (necesario > disponible) navbar.classList.add("sobre-en-menu");
+  }
+
+  ubicarSobre();
+  window.addEventListener("resize", ubicarSobre);
+  window.addEventListener("load", ubicarSobre);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(ubicarSobre);
  
   btn.addEventListener("click", (e) => {
     e.stopPropagation();
