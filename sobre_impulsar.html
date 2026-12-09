@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Qué es Impulsar?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="css/style.css?v=2">
+    <link rel="shortcut icon" href="images/isotipo.svg" type="image/x-icon">
+    <style>
+        /* Estilos propios de esta página (no hace falta tocar style.css) */
+        .sobre-lead {
+            max-width: 760px;
+            margin: 14px auto 0;
+            text-align: center;
+            font-size: 1.05rem;
+            color: #444;
+            line-height: 1.7;
+        }
+
+        .sobre-lead strong {
+            color: var(--primary-color);
+        }
+
+        .sobre-subtitulo {
+            text-align: center;
+            font-size: 1.4rem;
+            margin: 46px 0 22px;
+        }
+
+        .sobre-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .sobre-card {
+            background: #fff;
+            border: 1px solid #e4e4e4;
+            border-radius: 14px;
+            padding: 24px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .sobre-icono {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: #eaf2ff;
+            color: var(--primary-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            margin-bottom: 14px;
+        }
+
+        .sobre-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+
+        .sobre-card p {
+            font-size: 0.95rem;
+            color: #555;
+            line-height: 1.65;
+        }
+
+        .sobre-card .sobre-enlace {
+            margin-top: auto;
+            padding-top: 14px;
+            font-weight: 600;
+            font-size: 0.92rem;
+            color: var(--primary-color);
+        }
+
+        .sobre-card .sobre-enlace:hover {
+            text-decoration: underline;
+        }
+
+        .sobre-cierre {
+            max-width: 900px;
+            margin: 30px auto 0;
+            background: #f2f7ff;
+            border-left: 4px solid var(--primary-color);
+            border-radius: 10px;
+            padding: 20px 24px;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        .sobre-acciones {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 28px;
+        }
+
+        @media (max-width: 700px) {
+            .sobre-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .sobre-lead {
+                font-size: 1rem;
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/isotipo.ico" alt="logo-immpulsar">
+                </a>
+                <a href="https://activajuventudesymilitancia.com.ar/index.html#bienvenida">
+                    <img src="images/av-azul.ico" alt="logo-activá">
+                </a>
+            </div>
+
+            <button class="hamburger-btn" id="hamburgerBtn" aria-label="Abrir menú" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <div class="navbar-panel" id="navbarPanel">
+                <div class="main-menu">
+                    <ul>
+                        <li>
+                            <a href="index.html">Inicio</a>
+                        </li>
+                        <li>
+                            <a href="tutorial.html">Tutorial</a>
+                        </li>
+                        <li>
+                            <a href="registro.html">Registrar servicio</a>
+                        </li>
+                        <li>
+                            <a href="certificaciones.html">Certificaciones</a>
+                        </li>
+                        <li>
+                            <a href="sobre_impulsar.html">Sobre Impulsar</a>
+                        </li>
+                        <li>
+                            <a class="btn" href="#" id="navLoginBtn">
+                                <i class="fas fa-user"></i> Iniciar sesión
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <h1 class="text-xl text-center">¿Qué es Impulsar?</h1>
+
+            <p class="sobre-lead">
+                Impulsar es una herramienta creada <strong>por y para los vecinos y vecinas de Tierras Argentinas</strong>,
+                que nació en Activá, una agrupación de militancia. Su objetivo es conectar a las trabajadoras y los
+                trabajadores que tienen un oficio o brindan un servicio con los vecinos que buscan contratarlo, para que
+                el trabajo y los recursos circulen dentro del barrio en lugar de irse a otros lugares por falta de difusión.
+            </p>
+
+            <h2 class="sobre-subtitulo">¿Qué vas a encontrar acá?</h2>
+
+            <div class="sobre-grid">
+                <article class="sobre-card">
+                    <div class="sobre-icono"><i class="fas fa-handshake" aria-hidden="true"></i></div>
+                    <h3>Conexión barrial</h3>
+                    <p>
+                        Un punto de encuentro directo entre quienes ofrecen un oficio o servicio y los vecinos que
+                        necesitan resolver o contratar algo cerca de su casa.
+                    </p>
+                    <a class="sobre-enlace" href="index.html">Ver el directorio <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                </article>
+
+                <article class="sobre-card">
+                    <div class="sobre-icono"><i class="fas fa-graduation-cap" aria-hidden="true"></i></div>
+                    <h3>Profesionalización y formación</h3>
+                    <p>
+                        Buscamos acercar talleres y certificaciones para que más vecinos puedan capacitarse y acceder a
+                        mejores oportunidades laborales. Mientras trabajamos para llevar talleres al barrio, reunimos
+                        información sobre instituciones cercanas a Tierras Argentinas donde se dictan cursos y
+                        certificaciones, e indicamos cuáles son gratuitas y cuáles tienen algún costo.
+                    </p>
+                    <a class="sobre-enlace" href="certificaciones.html">Ver dónde capacitarte <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                </article>
+            </div>
+
+            <p class="sobre-cierre">
+                Impulsar busca fortalecer el trabajo local, acercar herramientas útiles y lograr que el crecimiento y el
+                beneficio queden en la comunidad de Tierras Argentinas.
+            </p>
+
+            <div class="sobre-acciones">
+                <a class="btn btn-primary" href="registro.html">Registrar mi servicio</a>
+                <a class="btn btn-dark" href="tutorial.html">Ver cómo funciona</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+    <div class="container footer-container">
+        <div class="footer-spacer" aria-hidden="true"></div>
+        <img class="footer-logo" src="images/isologotipo.png" alt="logo">
+        <div class="footer-derecha">
+            <div class="footer-contacto">
+                Contacto: <a href="mailto:impulsar.av@gmail.com">impulsar.av@gmail.com</a>
+            </div>
+            <div class="footer-terminos">
+                <a href="sobre_impulsar.html">Sobre Impulsar</a>
+            </div>
+            <div class="footer-terminos">
+                <a href="terminos.html">Términos y Condiciones</a>
+            </div>
+        </div>
+    </div>
+    </footer>
+
+    <script src="js/password-toggle.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/seguimientos.js"></script>
+    <script src="js/menu.js"></script>
+</body>
+</html>
